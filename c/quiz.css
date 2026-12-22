@@ -35,3 +35,13 @@ form.nocons .cerr{display:block}
 .chips button{padding:10px 16px;border-radius:var(--r);border:1.5px solid var(--line);background:#fff;font:700 15px var(--body);cursor:pointer;color:var(--text)}
 .chips button.on{background:var(--ink);border-color:var(--ink);color:#fff}
 @media(min-width:900px){.qz.open{padding:30px}.qbox{max-width:760px;height:auto;max-height:90vh;border-radius:var(--r-lg)}.qbody{padding:40px 44px}.opts{grid-template-columns:1fr 1fr}}
+
+/* Keep the dialog stationary across questions, contact form and validation. */
+.qbox{overflow:hidden;height:100%;max-height:100%}
+.qtop{flex:none}
+.qbody{min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;overflow-anchor:none}
+.qbody:has(.opts){display:flex;flex-direction:column}
+.qbody:has(.opts)>*{flex:none}
+.qbody .opts{margin-bottom:20px}
+.qbody .opts+.qback{align-self:flex-start;margin-top:auto}
+@media(min-width:900px){.qbox{height:min(660px,90vh);height:min(660px,90svh)}}

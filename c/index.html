@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex"><link rel="icon" href="img/logo-mark.svg">
 <link rel="preload" as="script" href="pocket.js?v=13" media="(max-width:940px)" fetchpriority="high">
 <link rel="preload" as="script" href="part0.js?v=13" media="(max-width:940px)" fetchpriority="high">
-<link rel="stylesheet" href="quiz.css"><link rel="stylesheet" href="green.css?v=13">
+<link rel="stylesheet" href="quiz.css?v=14"><link rel="stylesheet" href="green.css?v=13">
 </head><body>
 <header><a class="brand" href="#start"><img src="img/logo-mark.svg" alt="">Сонель</a>
 <nav><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#trust">Вопросы</a><a href="#team">О компании</a><a href="#office">Контакты</a></nav>
@@ -207,7 +207,7 @@ smallScreen.addEventListener('change',()=>{if(!document.querySelector('.qz.open'
   let Q=[service],preset=-1;
 
   var qz=document.getElementById('qz'),body=document.getElementById('qbody'),bar2=document.getElementById('qbar'),st=document.getElementById('qst'),step=0,ans=[],via='Звонок',last;
-  function focusQuestion(){const title=body.querySelector('h3');if(title){title.tabIndex=-1;title.focus({preventScroll:true})}else body.querySelector('.chips button')?.focus()}
+  function focusQuestion(){body.scrollTop=0;const title=body.querySelector('h3');if(title){title.tabIndex=-1;title.focus({preventScroll:true})}else body.querySelector('.chips button')?.focus()}
   function render(){
     if(step<Q.length){
       st.textContent=Q[step]===service?'Расчёт стоимости':'Вопрос '+(step+1)+' из '+Q.length;bar2.style.width=((step+1)/(Q.length+1)*100)+'%';
