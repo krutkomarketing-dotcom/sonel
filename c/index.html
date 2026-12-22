@@ -102,9 +102,8 @@ for(const section of document.querySelectorAll('#services,#trust,#team')){
  }
  let width;
  function reserve(force=false){
-  if(!force&&copy.offsetWidth===width)return;
-  width=copy.offsetWidth;
-  if(innerWidth<=940){copy.style.minHeight='';return}
+  if(!force&&copy.getBoundingClientRect().width===width)return;
+  width=copy.getBoundingClientRect().width;
   const probe=copy.cloneNode(true);
   probe.inert=true;
   probe.style.cssText='position:absolute;visibility:hidden;pointer-events:none;min-height:0;width:'+width+'px;left:0;top:0';
@@ -114,7 +113,7 @@ for(const section of document.querySelectorAll('#services,#trust,#team')){
   const min=probe.offsetHeight-heights.reduce((a,b)=>a+b,0)+Math.max(...heights);
   probe.remove();copy.style.minHeight=Math.ceil(min+1)+'px';
  }
- reserve();document.fonts.ready.then(()=>reserve(true));
+ requestAnimationFrame(()=>reserve(true));document.fonts.ready.then(()=>reserve(true));
  new ResizeObserver(()=>reserve()).observe(copy);
 }
 const rates=document.querySelectorAll('[data-price]');
