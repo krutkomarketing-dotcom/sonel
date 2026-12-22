@@ -125,13 +125,29 @@ const plans=[
  ['Кадровый учёт','Приём, перевод и увольнение','Приказы и договоры подряда','Воинский учёт','Стоимость зависит от численности штата и количества кадровых изменений за месяц.'],
  ['Отдельные услуги','Зарплата, отпускные и больничные','Первичные документы','Подготовка отчётности','Можно поручить нам одну задачу или несколько. Цена зависит от объёма работы.']
 ];
+// All tariffs share one grid cell. The tallest determines its height at any width.
+const template=document.createElement('div');
+template.append(...plan.childNodes);
+plan.style.display='grid';
+const panels=plans.map((p,i)=>{
+ const panel=template.cloneNode(true);
+ panel.style.gridArea='1 / 1';
+ panel.querySelector('h3').textContent=p[0];
+ panel.querySelector('strong').textContent=rates[i].querySelector('b').textContent+(i===0?' в месяц':'');
+ panel.querySelectorAll('li').forEach((li,n)=>li.textContent=p[n+1]);
+ panel.querySelector('p').textContent=p[4];
+ panel.style.visibility=i?'hidden':'visible';
+ panel.inert=i!==0;
+ plan.append(panel);
+ return panel
+});
 rates.forEach((button,i)=>button.onclick=()=>{
- rates.forEach(x=>x.setAttribute('aria-pressed',x===button));
- const p=plans[i];
- plan.querySelector('h3').textContent=p[0];
- plan.querySelector('strong').textContent=button.querySelector('b').textContent+(i===0?' в месяц':'');
- plan.querySelectorAll('li').forEach((li,n)=>li.textContent=p[n+1]);
- plan.querySelector('p').textContent=p[4];
+ rates.forEach((x,n)=>{
+  x.setAttribute('aria-pressed',n===i);
+  panels[n].style.visibility=n===i?'visible':'hidden';
+  panels[n].inert=n!==i;
+ });
+ plan.prepend(panels[i]);
 });
 </script>
 <script>
