@@ -4,7 +4,9 @@
 <title>Сонель — бухгалтерия для ООО и ИП в Минске</title>
 <meta name="description" content="Бухгалтерский и кадровый учёт с 2011 года. Обслуживание ООО от 450 рублей в месяц. Минск, Неманская, 24.">
 <meta name="robots" content="noindex"><link rel="icon" href="img/logo-mark.svg">
-<link rel="stylesheet" href="quiz.css"><link rel="stylesheet" href="green.css?v=12">
+<link rel="preload" as="script" href="pocket.js?v=13" media="(max-width:940px)" fetchpriority="high">
+<link rel="preload" as="script" href="part0.js?v=13" media="(max-width:940px)" fetchpriority="high">
+<link rel="stylesheet" href="quiz.css"><link rel="stylesheet" href="green.css?v=13">
 </head><body>
 <header><a class="brand" href="#start"><img src="img/logo-mark.svg" alt="">Сонель</a>
 <nav><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#trust">Вопросы</a><a href="#team">О компании</a><a href="#office">Контакты</a></nav>
@@ -15,7 +17,7 @@
 <main>
 <section id="start">
 <div class="copy">
-<h1>Бухгалтерия <br>для ООО и ИП <br>в Минске</h1>
+<h1>Бухгалтерия <br>для ООО и ИП <br>в Минске</h1><div class="calc-slot" aria-hidden="true"></div>
 <p>С 2011 года ведём учёт, рассчитываем зарплату и налоги, сдаём отчётность. С инспекторами общаемся сами.</p>
 <div class="actions"><button data-quiz>Узнать стоимость <span>↗</span></button><a href="tel:+375291402025">Позвонить</a></div>
 </div><a class="scroll" href="#services">↓ &nbsp; Что мы делаем</a></section>
@@ -160,7 +162,7 @@ const years=year-2011-Number(today<new Date(year,4,14));
 const last=years%10,plural=years%100>=11&&years%100<=14?0:last===1?1:last>=2&&last<=4?2:0;
 window.sonelYears=[32+Math.floor(years/10),42+last,52+plural];
 const bundle=document.createElement('script');
-bundle.src=smallScreen.matches?'pocket.js?v=12':'motion.js?v=12';
+bundle.src=smallScreen.matches?'pocket.js?v=13':'motion.js?v=12';
 bundle.onerror=()=>document.body.classList.remove('motion');
 document.body.classList.add('motion');document.head.append(bundle);
 smallScreen.addEventListener('change',()=>{if(!document.querySelector('.qz.open'))location.reload()});

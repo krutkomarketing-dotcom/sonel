@@ -195,3 +195,25 @@ details[open] summary::after{background-size:100% 2px,2px 0}
 .registry-actions :is(button,a){display:inline-flex;align-items:center;min-height:42px;font:inherit;color:inherit}
 #copy-unp{background:transparent;border:0;padding:0;text-decoration:underline dotted;text-underline-offset:5px;cursor:pointer}
 @media(max-width:520px){.registry-actions{flex-direction:column;align-items:flex-start;gap:0}}
+
+.calc-slot{display:none}
+@media(max-width:940px){
+ .motion section#start:not(#team){padding-block:clamp(85px,11svh,110px) 36px}
+ .motion #start h1{font-size:clamp(34px,10.6vw,59px);margin:0;text-align:center;line-height:1.06}
+ .motion .calc-slot{display:block;height:clamp(170px,min(64vw,32svh),320px);margin:18px auto 10px}
+ .motion #start .copy>p{display:block;width:100%;min-height:0;max-width:43ch;margin:0 auto 21px;text-align:center;text-wrap:balance;font-size:clamp(15px,4.3vw,19px);line-height:1.46}
+ .motion #start .actions{max-width:430px;margin:auto;flex-wrap:nowrap}
+ .motion #start .actions>*{min-width:0;padding-inline:5px;font-size:clamp(13px,3.8vw,16px)}
+ .motion #start .actions span{display:none}
+ #price .rates{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;border:none}
+ .motion #price .rates button,#price .rates button{
+  background:#fff;color:#073e31;border:1px solid #88aa9a;border-radius:14px;
+  padding:13px clamp(8px,2.4vw,16px);font-size:clamp(13px,3.75vw,17px);font-weight:750;
+  line-height:1.22;letter-spacing:-.025em;display:flex;flex-direction:column;gap:5px;align-items:flex-start;justify-content:center;
+  transition:background-color .16s,color .16s,border-color .16s
+ }
+ #price .rates button[aria-pressed=true]{color:white;background:#00583e;border-color:#00583e}
+ #price .rates b{margin:0;font-size:clamp(13px,3.6vw,16px);font-weight:550}
+ .motion #price h2{margin-bottom:20px}
+}
+@media(max-width:350px){.motion #price .rates button{font-size:13px;padding-inline:7px}}
