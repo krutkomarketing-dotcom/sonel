@@ -4,7 +4,7 @@
 <title>Сонель — бухгалтерия для ООО и ИП в Минске</title>
 <meta name="description" content="Бухгалтерский и кадровый учёт с 2011 года. Обслуживание ООО от 450 рублей в месяц. Минск, Неманская, 24.">
 <meta name="robots" content="noindex"><link rel="icon" href="img/logo-mark.svg">
-<link rel="stylesheet" href="quiz.css"><link rel="stylesheet" href="green.css?v=11">
+<link rel="stylesheet" href="quiz.css"><link rel="stylesheet" href="green.css?v=12">
 </head><body>
 <header><a class="brand" href="#start"><img src="img/logo-mark.svg" alt="">Сонель</a>
 <nav><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#trust">Вопросы</a><a href="#team">О компании</a><a href="#office">Контакты</a></nav>
@@ -52,8 +52,8 @@
 <section id="team"><img class="team" loading="lazy" decoding="async" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-set="img/small.webp 700w, img/people.webp 1296w" sizes="(max-width:940px) 88vw,42vw" alt="Команда «Сонель»" width="1296" height="759">
 <noscript><img src="img/people.webp" alt="Команда «Сонель»" style="width:100%"></noscript><div class="copy"><h2>Давайте<br>знакомиться</h2>
 <p>Мы — команда «Сонель». Нанимаете первого сотрудника? Наш кадровик поможет с договором, а бухгалтер рассчитает первую зарплату и налоги.</p><p>Если придёт письмо из налоговой, перешлите его нам. Разберёмся вместе и подготовим ответ. А если удобнее поговорить лично, приезжайте к нам на Неманскую.</p>
-<details class="record"><summary>Реквизиты ООО «Сонель»</summary><dl><div><dt>УНП</dt><dd>191448957</dd></div><div><dt>Регистрация</dt><dd>14 мая 2011 г.</dd></div><div><dt>Статус</dt><dd>Действующий</dd></div></dl>
-<a class="under" href="https://www.portal.nalog.gov.by/grp/getData?unp=191448957&amp;charset=UTF-8&amp;type=json" target="_blank" rel="noopener">Реестр МНС ↗</a></details><a class="hello" href="https://t.me/+375291402025">Написать в Telegram ↗</a></div></section>
+<details class="record"><summary>Реквизиты ООО «Сонель»</summary><dl><div><dt>УНП</dt><dd id="unp">191448957</dd></div><div><dt>Регистрация</dt><dd>14 мая 2011 г.</dd></div><div><dt>Статус</dt><dd>Действующий</dd></div></dl>
+<div class="registry-actions"><button type="button" id="copy-unp" aria-live="polite">Скопировать УНП</button><a class="under" href="https://grp.nalog.gov.by/grp/" target="_blank" rel="noopener">Открыть поиск МНС ↗</a></div></details><a class="hello" href="https://t.me/+375291402025">Написать в Telegram ↗</a></div></section>
 <section id="office"><div class="copy">
 <h2>Обсудим <br>ваш учёт?</h2>
 <a class="phone" href="tel:+375291402025">+375 29 140-20-25</a>
@@ -133,6 +133,21 @@ rates.forEach((button,i)=>button.onclick=()=>{
 });
 </script>
 <script>
+const copyUnp=document.getElementById('copy-unp');
+let restoreLabel;
+copyUnp.onclick=async()=>{
+ const number=document.getElementById('unp');
+ try{
+  await navigator.clipboard.writeText(number.textContent);
+  copyUnp.textContent='УНП скопирован';
+ }catch{
+  const range=document.createRange();range.selectNodeContents(number);
+  const selection=getSelection();selection.removeAllRanges();selection.addRange(range);
+  copyUnp.textContent='Выделено для копирования';
+ }
+ clearTimeout(restoreLabel);
+ restoreLabel=setTimeout(()=>copyUnp.textContent='Скопировать УНП',2300);
+};
 const people=document.querySelector('.team');
 const showTeam=()=>{people.srcset=people.dataset.set;people.src='img/people.webp'};
 if('IntersectionObserver' in window){
