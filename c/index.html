@@ -4,10 +4,10 @@
 <title>Сонель — бухгалтерия для ООО и ИП в Минске</title>
 <meta name="description" content="Бухгалтерский и кадровый учёт с 2011 года. Обслуживание ООО от 450 рублей в месяц. Минск, Неманская, 24.">
 <meta name="robots" content="noindex"><link rel="icon" href="img/logo-mark.svg">
-<link rel="stylesheet" href="quiz.css"><link rel="stylesheet" href="green.css?v=6">
+<link rel="stylesheet" href="quiz.css"><link rel="stylesheet" href="green.css?v=7">
 </head><body>
 <header><a class="brand" href="#start"><img src="img/logo-mark.svg" alt="">Сонель</a>
-<nav><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#trust">Гарантии</a><a href="#team">О компании</a><a href="#office">Контакты</a></nav>
+<nav><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#trust">Вопросы</a><a href="#team">О компании</a><a href="#office">Контакты</a></nav>
 <a class="tel" href="tel:+375291402025">+375 29 140-20-25</a>
 <button class="request" data-quiz>Узнать стоимость <span>↗</span></button>
 <button id="burger" aria-label="Меню" aria-expanded="false">☰</button></header>
@@ -27,15 +27,27 @@
 <details><summary>Начало работы</summary><p>Поможем с регистрацией бизнеса. Сравним налоговые режимы по вашим доходам и расходам и настроим учёт до первой сделки.</p></details>
 </div></section>
 <section id="price"><div class="copy">
-<h2>Стоимость <br>обслуживания</h2>
-<div class="rates"><button data-price="450" aria-pressed="true">Учёт для ООО <b>от 450 руб./мес.</b></button><button data-price="200" aria-pressed="false">Учёт для ИП <b>от 200 руб.</b></button><button data-price="120" aria-pressed="false">Кадровый учёт <b>от 120 руб.</b></button><button data-price="100" aria-pressed="false">Один участок <b>от 100 руб.</b></button></div>
-<p id="rateNote" aria-live="polite">Бухгалтер и кадровик ведут весь учёт, от первичных документов до отчётности.</p>
+<h2>Цены на услуги</h2>
+<div class="rates" role="group" aria-label="Варианты обслуживания">
+<button data-price="450" aria-pressed="true">ООО <b>от 450 руб.</b></button>
+<button data-price="200" aria-pressed="false">ИП <b>от 200 руб.</b></button>
+<button data-price="120" aria-pressed="false">Кадры <b>от 120 руб.</b></button>
+<button data-price="100" aria-pressed="false">Часть учёта <b>от 100 руб.</b></button>
+</div>
+<div id="plan" aria-live="polite">
+<h3>Бухгалтерия для ООО</h3>
+<strong>от 450 руб. в месяц</strong>
+<ul><li>Накладные, акты и платежи</li><li>Расчёт зарплаты и налогов</li><li>Декларации, отчёты в ФСЗН и Белгосстрах</li></ul>
+<p>Для расчёта нужны налоговый режим, количество документов в месяц и численность штата.</p>
+</div>
 <button class="request" data-quiz>Запросить расчёт <span>↗</span></button></div></section>
 <section id="trust"><div class="copy">
-<h2>Кто отвечает <br>за ошибки?</h2>
-<p>Если из-за нашей ошибки вам начислят штраф или пеню, возместим их по договору. Профессиональная ответственность «Сонель» застрахована в Белгосстрахе.</p>
-<details><summary>Кто общается с налоговой?</summary><p>Наши специалисты отвечают на запросы инспекторов и готовят документы для проверок.</p></details>
-<details><summary>Что будет в отпуске бухгалтера?</summary><p>Коллега подхватит работу и сдаст отчёты по вашему графику.</p></details>
+<h2>Частые вопросы</h2>
+<details open><summary>Как перейти к вам от другого бухгалтера?</summary><p>Согласуем дату передачи дел. Запросим базу 1С, первичные документы и последнюю отчётность. Сверим остатки и подготовим акт передачи на подпись.</p></details>
+<details><summary>Нужно ли каждый месяц приезжать в офис?</summary><p>Документы можно передавать удалённо. Заранее договоримся, как получать акты и накладные и какие оригиналы понадобятся. Текущие вопросы решаем по телефону или в мессенджере.</p></details>
+<details><summary>Можно передать только расчёт зарплаты?</summary><p>Да. Ваш бухгалтер продолжит вести остальной учёт, а мы рассчитаем зарплату, отпускные и больничные. Согласуем, кто передаёт табели и сдаёт отчётность.</p></details>
+<details><summary>Что влияет на стоимость обслуживания?</summary><p>Важны объём документов и платежей, налоговый режим, число сотрудников и задачи, которые вы нам передаёте. Например, для расчёта только кадрового учёта уточним, сколько человек в штате и как часто вы нанимаете сотрудников.</p></details>
+<details><summary>Кто возместит штраф за ошибку в отчёте?</summary><p>Если штраф или пеню начислили из-за нашей ошибки, возместим их по условиям договора. Профессиональная ответственность «Сонель» застрахована в Белгосстрахе.</p></details>
 </div></section>
 <section id="team"><img class="team" src="img/team.webp" alt="Команда «Сонель» в минском офисе" width="1440" height="1109">
 <div class="copy"><h2>Давайте<br>знакомиться</h2>
@@ -57,9 +69,22 @@
 const head=document.querySelector('header'),burger=document.querySelector('#burger');
 head.onclick=e=>{const show=e.target===burger&&!head.classList.contains('open');head.classList.toggle('open',show);burger.setAttribute('aria-expanded',show);burger.textContent=show?'×':'☰'};
 for(const item of document.querySelectorAll('details'))item.addEventListener('toggle',()=>{if(item.open)item.parentNode.querySelectorAll('details').forEach(other=>{if(other!==item)other.open=false})});
-const notes=['Бухгалтер и кадровик ведут весь учёт, от первичных документов до отчётности.','Ведём книгу учёта, готовим декларации и отчётность в ФСЗН.','Оформляем приказы и договоры, ведём воинский учёт.','Можно передать зарплату, первичные документы или только отчётность.'];
 const rates=document.querySelectorAll('[data-price]');
-rates.forEach((button,i)=>button.onclick=()=>{rates.forEach(x=>x.setAttribute('aria-pressed',x===button));document.querySelector('#rateNote').textContent=notes[i]});
+const plan=document.querySelector('#plan');
+const plans=[
+ ['Бухгалтерия для ООО','Накладные, акты и платежи','Расчёт зарплаты и налогов','Декларации, отчёты в ФСЗН и Белгосстрах','Для расчёта нужны налоговый режим, количество документов в месяц и численность штата.'],
+ ['Бухгалтерия для ИП','Книга учёта доходов и расходов','Расчёт налогов и подготовка деклараций','Отчётность в ФСЗН','Уточним вид деятельности, сколько документов вы оформляете и есть ли наёмные сотрудники.'],
+ ['Кадровый учёт','Приём, перевод и увольнение','Приказы и договоры подряда','Воинский учёт','Стоимость зависит от численности штата и количества кадровых изменений за месяц.'],
+ ['Отдельный участок','Зарплата, отпускные и больничные','Первичные документы','Подготовка отчётности','Выберите один участок. Для расчёта уточним объём работы и какие документы уже готовы.']
+];
+rates.forEach((button,i)=>button.onclick=()=>{
+ rates.forEach(x=>x.setAttribute('aria-pressed',x===button));
+ const p=plans[i];
+ plan.querySelector('h3').textContent=p[0];
+ plan.querySelector('strong').textContent=button.querySelector('b').textContent+(i===0?' в месяц':'');
+ plan.querySelectorAll('li').forEach((li,n)=>li.textContent=p[n+1]);
+ plan.querySelector('p').textContent=p[4];
+});
 </script>
 <script defer src="motion.js?v=6"></script>
 <div class="qz" id="qz" role="dialog" aria-modal="true" aria-labelledby="qtitle">
@@ -71,23 +96,28 @@ rates.forEach((button,i)=>button.onclick=()=>{rates.forEach(x=>x.setAttribute('a
 
 <script src="contact.js"></script><script>(function(){
   // ---- квиз ----
-  var Q=[
-    {q:'Какая у вас форма бизнеса?',a:['ООО, ЧУП, ОДО','ИП','Только регистрирую','Другое']},
-    {q:'Какая система налогообложения?',a:['УСН без НДС','Общая система с НДС','Общая система без НДС','Не знаю, подскажите']},
-    {q:'Сколько у вас сотрудников?',a:['Нет','1–5','6–15','Больше 15']},
-    {q:'Что нужно?',a:['Весь учёт','Отдельный участок','Только кадры','Восстановить запущенный учёт']}
-  ];
+  const service={q:'Что хотите передать бухгалтеру?',a:['Весь учёт ООО','Весь учёт ИП','Кадровый учёт','Один участок','Восстановление учёта','Ещё выбираю']};
+  const staff={q:'Сколько сотрудников в штате?',a:['Пока никого','1–5','6–15','16–30','Больше 30']};
+  const docs={q:'Сколько документов оформляете в месяц?',hint:'Посчитайте примерно акты, накладные и платежи.',a:['Пока нет операций','До 25','26–50','51–100','Больше 100','Пока не знаю']};
+  const regime={q:'Какая у компании система налогообложения?',a:['Упрощённая','Общая с НДС','Общая без НДС','Нужно подобрать']};
+  const field={q:'Чем вы занимаетесь?',a:['Услуги','Торговля','Производство','Строительство','Другое','Ещё не начали работу']};
+  const scope={q:'Какой участок нужен?',a:['Зарплата','Первичные документы','Отчётность','Несколько участков']};
+  const changes={q:'Сколько приёмов, переводов и увольнений бывает в месяц?',a:['Обычно нет','1–3','4–10','Больше 10','Пока не знаю']};
+  const period={q:'За какой период нужно восстановить учёт?',a:['До трёх месяцев','До года','Больше года','Нужно проверить']};
+  const paths=[[regime,docs,staff],[field,docs,staff],[staff,changes],[scope,docs,staff],[period,docs,staff],[field,docs,staff]];
+  let Q=[service],preset=-1;
+
   var qz=document.getElementById('qz'),body=document.getElementById('qbody'),bar2=document.getElementById('qbar'),st=document.getElementById('qst'),step=0,ans=[],via='Звонок',last;
   function render(){
     if(step<Q.length){
-      st.textContent='Вопрос '+(step+1)+' из '+Q.length;bar2.style.width=((step+1)/(Q.length+1)*100)+'%';
-      var h='<h3 id="qtitle">'+Q[step].q+'</h3><div class="opts">';
+      st.textContent=Q[step]===service?'Расчёт стоимости':'Вопрос '+(step+1)+' из '+Q.length;bar2.style.width=((step+1)/(Q.length+1)*100)+'%';
+      var h='<h3 id="qtitle">'+Q[step].q+'</h3>'+(Q[step].hint?'<p class="qhint">'+Q[step].hint+'</p>':'')+'<div class="opts">';
       Q[step].a.forEach(function(t,i){h+='<button class="opt'+(ans[step]===t?' on':'')+'" data-i="'+i+'"><i></i>'+t+'</button>'});
       body.innerHTML=h+'</div>'+(step?'<button class="qback">Назад</button>':'');
-      body.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){ans[step]=Q[step].a[+b.dataset.i];step++;render();body.querySelector('.opt,.chips button').focus()})});
+      body.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){if(Q[step]===service){Q=[service,...paths[+b.dataset.i]];ans=[]}ans[step]=Q[step].a[+b.dataset.i];step++;render();body.querySelector('.opt,.chips button').focus()})});
     }else{
       st.textContent='Последний шаг';bar2.style.width='100%';
-      body.innerHTML='<h3 id="qtitle">Куда сообщить стоимость?</h3>'+
+      body.innerHTML='<h3 id="qtitle">Как с вами связаться?</h3>'+
       '<form class="qf" data-lendos-form novalidate>'+
       '<div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>'+
       '<div class="chips" role="group" aria-label="Способ связи">'+['Звонок','Telegram','Viber','WhatsApp'].map(function(c){return '<button type="button" class="'+(c===via?'on':'')+'">'+c+'</button>'}).join('')+'</div>'+
@@ -103,12 +133,12 @@ rates.forEach((button,i)=>button.onclick=()=>{rates.forEach(x=>x.setAttribute('a
         e.preventDefault();if(f.website.value)return;
         var fl=f.phone.closest('.fld'),ok=f.phone.value.replace(/\D/g,'').length>=9,c=f.consent.checked;fl.classList.toggle('bad',!ok);f.classList.toggle('nocons',!c);
         if(!ok){f.phone.focus();return}if(!c){f.consent.focus();return}
-        var info=ans.map(function(a,i){return Q[i].q+' '+a});if(last.closest('#price'))info.unshift(document.querySelector('[data-price][aria-pressed=true]').innerText);prepareLetter(f,info,via);
+        var info=ans.map(function(a,i){return Q[i].q+' '+a});if(last.closest('#price'))info.unshift(plans[preset][0]+' — '+plan.querySelector('strong').textContent);prepareLetter(f,info,via);
       });
     }
     var back=body.querySelector('.qback');if(back)back.addEventListener('click',function(){step--;render();body.querySelector('.opt').focus()});
   }
-  function open(e){if(e)e.preventDefault();last=e&&e.currentTarget;via='Звонок';step=0;ans=[];render();qz.classList.add('open');document.body.style.overflow='hidden';var o=body.querySelector('.opt');if(o)o.focus()}
+  function open(e){if(e)e.preventDefault();last=e&&e.currentTarget;via='Звонок';step=0;ans=[];preset=last.closest('#price')?[...rates].findIndex(x=>x.getAttribute('aria-pressed')==='true'):-1;Q=preset<0?[service]:paths[preset];render();qz.classList.add('open');document.body.style.overflow='hidden';var o=body.querySelector('.opt');if(o)o.focus()}
   function close(){qz.classList.remove('open');document.body.style.overflow='';if(last)last.focus()}
   document.querySelectorAll('[data-quiz]').forEach(function(b){b.addEventListener('click',open)});
   document.getElementById('qx').addEventListener('click',close);
