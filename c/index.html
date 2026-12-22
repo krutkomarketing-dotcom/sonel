@@ -95,7 +95,7 @@ if('IntersectionObserver' in window){
 }else showTeam();
 const smallScreen=matchMedia('(max-width:940px)');
 const bundle=document.createElement('script');
-bundle.src=smallScreen.matches?'pocket.js?v=9':'motion.js?v=9';
+bundle.src=smallScreen.matches?'pocket.js?v=9':'motion.js?v=10';
 bundle.onerror=()=>document.body.classList.remove('motion');
 document.body.classList.add('motion');document.head.append(bundle);
 smallScreen.addEventListener('change',()=>{if(!document.querySelector('.qz.open'))location.reload()});
