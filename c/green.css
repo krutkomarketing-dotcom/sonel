@@ -171,3 +171,22 @@ body:not(.motion) #team{display:flex;flex-wrap:wrap}
 .mobile-model{position:absolute;pointer-events:none;z-index:3}
 #office .phone:hover{color:#baf69f}
 @media(max-width:940px){.motion #team .team{margin-block:0 26px}}
+
+/* Keep summary focus inside the row and reveal the answer below it. */
+details{overflow-anchor:none}
+summary:focus-visible{outline-offset:-3px;border-radius:4px}
+summary:not(:focus-visible){outline:none}
+.answer{display:flow-root}
+.record[open]{padding-bottom:0}
+.record .answer{padding-bottom:16px}
+summary::after,details[open] summary::after{content:'';width:12px;height:12px;flex:none;background:linear-gradient(currentColor 0 0) center/100% 2px no-repeat,linear-gradient(currentColor 0 0) center/2px 100% no-repeat;transition:background-size .2s ease}
+details[open] summary::after{background-size:100% 2px,2px 0}
+@supports selector(details::details-content) and (interpolate-size:allow-keywords){
+ details::details-content{display:block;overflow:clip;block-size:0;opacity:0;interpolate-size:allow-keywords;transition:block-size .32s cubic-bezier(.22,.75,.25,1),opacity .18s ease,content-visibility .32s allow-discrete}
+ details[open]::details-content{block-size:auto;opacity:1}
+}
+@media(prefers-reduced-motion:reduce){details::details-content,summary::after{transition:none}}
+
+.qbody h3[tabindex="-1"]:focus{outline:none}
+
+.answer{overflow:hidden}
