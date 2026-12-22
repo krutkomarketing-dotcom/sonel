@@ -160,7 +160,7 @@ const years=year-2011-Number(today<new Date(year,4,14));
 const last=years%10,plural=years%100>=11&&years%100<=14?0:last===1?1:last>=2&&last<=4?2:0;
 window.sonelYears=[32+Math.floor(years/10),42+last,52+plural];
 const bundle=document.createElement('script');
-bundle.src=smallScreen.matches?'pocket.js?v=11':'motion.js?v=11';
+bundle.src=smallScreen.matches?'pocket.js?v=12':'motion.js?v=12';
 bundle.onerror=()=>document.body.classList.remove('motion');
 document.body.classList.add('motion');document.head.append(bundle);
 smallScreen.addEventListener('change',()=>{if(!document.querySelector('.qz.open'))location.reload()});
