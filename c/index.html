@@ -4,7 +4,7 @@
 <title>Сонель — бухгалтерия для ООО и ИП в Минске</title>
 <meta name="description" content="Бухгалтерский и кадровый учёт с 2011 года. Обслуживание ООО от 450 рублей в месяц. Минск, Неманская, 24.">
 <meta name="robots" content="noindex"><link rel="icon" href="img/logo-mark.svg">
-<link rel="stylesheet" href="quiz.css"><link rel="stylesheet" href="green.css">
+<link rel="stylesheet" href="quiz.css"><link rel="stylesheet" href="green.css?v=6">
 </head><body>
 <header><a class="brand" href="#start"><img src="img/logo-mark.svg" alt="">Сонель</a>
 <nav><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#trust">Гарантии</a><a href="#team">О компании</a><a href="#office">Контакты</a></nav>
@@ -38,10 +38,10 @@
 <details><summary>Что будет в отпуске бухгалтера?</summary><p>Коллега подхватит работу и сдаст отчёты по вашему графику.</p></details>
 </div></section>
 <section id="team"><img class="team" src="img/team.webp" alt="Команда «Сонель» в минском офисе" width="1440" height="1109">
-<div class="copy"><h2>Команда <br>«Сонель»</h2>
-<p>За вашей компанией закрепляем бухгалтера. Документы сотрудников ведёт кадровик. Вопросы можно обсудить с главным бухгалтером.</p>
-<dl><div><dt>Организация</dt><dd>ООО «Сонель»</dd></div><div><dt>УНП</dt><dd>191448957</dd></div><div><dt>Регистрация</dt><dd>14 мая 2011 г.</dd></div><div><dt>Статус</dt><dd>Действующий</dd></div></dl>
-<a class="under" href="https://www.portal.nalog.gov.by/grp/getData?unp=191448957&amp;charset=UTF-8&amp;type=json" target="_blank" rel="noopener">Реестр МНС ↗</a></div></section>
+<div class="copy"><h2>Давайте<br>знакомиться</h2>
+<p>Мы — команда «Сонель». Нанимаете первого сотрудника? Наш кадровик поможет с договором, а бухгалтер рассчитает первую зарплату и налоги.</p><p>Если придёт письмо из налоговой, перешлите его нам. Разберёмся вместе и подготовим ответ. А если удобнее поговорить лично, приезжайте к нам на Неманскую.</p>
+<details class="record"><summary>Реквизиты ООО «Сонель»</summary><dl><div><dt>УНП</dt><dd>191448957</dd></div><div><dt>Регистрация</dt><dd>14 мая 2011 г.</dd></div><div><dt>Статус</dt><dd>Действующий</dd></div></dl>
+<a class="under" href="https://www.portal.nalog.gov.by/grp/getData?unp=191448957&amp;charset=UTF-8&amp;type=json" target="_blank" rel="noopener">Реестр МНС ↗</a></details><a class="hello" href="https://t.me/+375291402025">Написать в Telegram ↗</a></div></section>
 <section id="office"><div class="copy">
 <h2>Обсудим <br>ваш учёт?</h2>
 <a class="phone" href="tel:+375291402025">+375 29 140-20-25</a>
@@ -61,7 +61,7 @@ const notes=['Бухгалтер и кадровик ведут весь учё�
 const rates=document.querySelectorAll('[data-price]');
 rates.forEach((button,i)=>button.onclick=()=>{rates.forEach(x=>x.setAttribute('aria-pressed',x===button));document.querySelector('#rateNote').textContent=notes[i]});
 </script>
-<script defer src="motion.js"></script>
+<script defer src="motion.js?v=6"></script>
 <div class="qz" id="qz" role="dialog" aria-modal="true" aria-labelledby="qtitle">
   <div class="qbox">
     <div class="qtop"><span class="st" id="qst"></span><div class="qbar"><i id="qbar"></i></div><button class="qx" id="qx" aria-label="Закрыть">×</button></div>
