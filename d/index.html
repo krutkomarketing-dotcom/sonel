@@ -344,6 +344,14 @@ header nav{gap:15px}header .phone{font-size:15px;gap:6px}header .outline{padding
 :root{--head-h:56px;--head-small:52px}header .outline{min-height:38px;padding-block:8px}
 .hero .scene{width:min(100%,calc((100svh - var(--head-h)) * 1.94))}}
 @media(prefers-reduced-motion:reduce){header .head{transition:none}}
+
+#ask .note:empty,.qf .note:empty{display:none}
+.note a{color:var(--ink);font-weight:750;text-decoration:underline}
+@media(prefers-reduced-motion:no-preference){
+@keyframes sonelIntro{from{opacity:.12;transform:translateY(6px)}to{opacity:1;transform:none}}
+.hero h1{animation:sonelIntro .64s cubic-bezier(.22,.61,.36,1) both}
+.soft-in{animation:sonelIntro .52s cubic-bezier(.22,.61,.36,1) both}
+}
 </style>
 </head><body id="home"><header><div class="wrap head"><a class="brand" href="#home"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><path d="M34 9a17 17 0 1 0 0 24" fill="none" stroke="#009783" stroke-width="7"/><circle cx="21" cy="21" r="6" fill="#204676"/></svg>Сонель</a><nav id="nav"><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#faq">Вопросы</a><a href="#about">О компании</a><a href="#office">Контакты</a></nav>
 <a class="phone" href="tel:+375291402025"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a16 16 0 0 0 7 7l2-3 5 2v4q0 2-3 1A20 20 0 0 1 3 6q0-3 1-3"/></svg>+375 29 140-20-25</a><button class="outline" data-quiz>Консультация</button><button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button></div></header>
@@ -382,7 +390,7 @@ rec.onclick=e=>{if(e.target===rec&& !rec.matches(':hover'))rec.close()};
 copy.onclick=async()=>{try{await navigator.clipboard.writeText('191448957');copy.textContent='УНП скопирован'}catch{const sel=getSelection();sel.selectAllChildren(rec.querySelector('dd'));copy.textContent='Выделено для копирования'}setTimeout(()=>copy.textContent='Скопировать УНП',2500)}
 </script></main>
 <footer id="office"><div class="inquiry"><div class="wrap pad inquiry-grid"><div class="invite"><h2>Сколько будет стоить ваш&nbsp;учёт?</h2><p>Расскажите, чем занимается компания, сколько у вас сотрудников и документов в месяц. Рассчитаем стоимость и объясним, какие услуги в неё входят.</p><div class="actions"><button type="button" class="btn" data-quiz>Запросить расчёт <span aria-hidden="true">↗</span></button><a href="tel:+375291402025">+375 29 140-20-25</a></div></div>
-<form id="ask"><h3>Заказать звонок</h3><div class="fld"><label for="callback-phone">Телефон</label><input id="callback-phone" name="phone" type="tel" autocomplete="tel" placeholder="+375 29 000-00-00" required maxlength="24"></div><label class="cons"><input type="checkbox" name="consent" required><span>Соглашаюсь на <a href="./politika.html" target="_blank" rel="noopener">обработку персональных данных</a></span></label><button class="btn" type="submit">Оставить заявку</button><p class="note" role="status" tabindex="-1">Демоверсия. Данные не отправляются.</p></form></div></div>
+<form id="ask"><h3>Заказать звонок</h3><div class="fld"><label for="callback-phone">Телефон</label><input id="callback-phone" name="phone" type="tel" autocomplete="tel" placeholder="+375 29 000-00-00" required maxlength="24"></div><label class="cons"><input type="checkbox" name="consent" required><span>Соглашаюсь на <a href="./politika.html" target="_blank" rel="noopener">обработку персональных данных</a></span></label><button class="btn" type="submit">Оставить заявку</button><p class="note" role="status" tabindex="-1"></p></form></div></div>
 <div class="bottom wrap"><div><a class="brand" href="#home"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><path d="M34 9a17 17 0 1 0 0 24" fill="none" stroke="#55d4b8" stroke-width="7"/><circle cx="21" cy="21" r="6" fill="#94efdb"/></svg>Сонель</a><p>Бухгалтерское обслуживание ООО и ИП в Минске с 2011 года.</p><button id="foot-record">Реквизиты компании</button></div><div><h3>Разделы сайта</h3><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#start">Передача учёта</a><a href="#faq">Частые вопросы</a><a href="#about">Руководители</a></div><div><h3>Офис в Минске</h3><address>ул. Неманская, 24<br>3 этаж, офис 20</address><p>Понедельник – пятница<br>с 9:00 до 18:00</p></div><div><h3>Связаться с нами</h3><a href="tel:+375291402025">+375 29 140-20-25</a><a href="tel:+375173603653">+375 17 360-36-53</a><a href="mailto:sonel.buh@gmail.com">sonel.buh@gmail.com</a><a href="https://t.me/+375291402025" target="_blank" rel="noopener">Написать в Telegram ↗</a></div></div><script>document.getElementById('foot-record').onclick=()=>document.getElementById('record').showModal()</script><div class="wrap"><div class="legal"><span>ООО «Сонель» · УНП 191448957</span><a href="./politika.html">Обработка персональных данных</a><a href="#home">Наверх ↑</a></div></div></footer>
 <script>
 const siteHeader=document.querySelector('body>header');
@@ -429,11 +437,11 @@ rates.forEach((button,i)=>button.onclick=()=>{
 
 <script>function setupRequest(form){
  const phone=form.elements.phone,notice=form.querySelector('.note');
- form.addEventListener('input',()=>{phone.setCustomValidity('');notice.textContent='Демоверсия. Данные не отправляются.'});
+ form.addEventListener('input',()=>{phone.setCustomValidity('');notice.textContent=''});
  form.onsubmit=e=>{
  e.preventDefault();
  if(phone.value.replace(/\D/g,'').length<9){phone.setCustomValidity('Проверьте номер телефона');phone.reportValidity();return}
- form.reset();notice.textContent='Демонстрация завершена. Заявка не отправлена.';notice.focus()
+ notice.innerHTML='Онлайн-заявки пока недоступны. <a href="tel:+375291402025">Позвонить в Сонель</a>';notice.focus()
  }
 }
 setupRequest(document.getElementById('ask'));
@@ -481,7 +489,7 @@ document.addEventListener('keydown', e => {
       ans[step]=Q[step].a[+b.dataset.i];step++;render();focusQuestion()})});
     }else{
       st.textContent='Последний шаг';bar2.style.width='100%';
-      body.innerHTML='<h3 id="qtitle">Как с вами связаться?</h3><form class="qf"><div class="fld"><label for="q-t">Телефон</label><input id="q-t" name="phone" type="tel" autocomplete="tel" placeholder="+375 29 000-00-00" required maxlength="24"></div><label class="cons"><input type="checkbox" name="consent" required><span>Соглашаюсь на <a href="./politika.html" target="_blank" rel="noopener">обработку персональных данных</a></span></label><button class="btn" type="submit">Оставить заявку</button><p class="note" role="status" tabindex="-1">Демоверсия. Данные не отправляются.</p></form><button class="qback">Назад</button>';
+      body.innerHTML='<h3 id="qtitle">Как с вами связаться?</h3><form class="qf"><div class="fld"><label for="q-t">Телефон</label><input id="q-t" name="phone" type="tel" autocomplete="tel" placeholder="+375 29 000-00-00" required maxlength="24"></div><label class="cons"><input type="checkbox" name="consent" required><span>Соглашаюсь на <a href="./politika.html" target="_blank" rel="noopener">обработку персональных данных</a></span></label><button class="btn" type="submit">Оставить заявку</button><p class="note" role="status" tabindex="-1"></p></form><button class="qback">Назад</button>';
       setupRequest(body.querySelector('form'));
     }
     var back=body.querySelector('.qback');if(back)back.addEventListener('click',function(){step--;render();focusQuestion()});
@@ -494,4 +502,14 @@ document.addEventListener('keydown', e => {
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&qz.classList.contains('open'))close()});
 })();
 </script>
-</body></html>
+<script>
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const headings=new IntersectionObserver(entries=>{
+   for(const entry of entries)if(entry.isIntersecting){
+     headings.unobserve(entry.target);
+     entry.target.classList.add('soft-in');
+   }
+ },{threshold:0.06});
+ document.querySelectorAll('#trust h2,#services h2,#price h2,#start h2,#faq h2,.invite h2').forEach(el=>headings.observe(el))
+}
+</script></body></html>
