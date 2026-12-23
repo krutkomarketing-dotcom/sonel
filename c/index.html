@@ -4,9 +4,9 @@
 <title>Сонель — бухгалтерия для ООО и ИП в Минске</title>
 <meta name="description" content="Бухгалтерский и кадровый учёт с 2011 года. Пакеты для ИП, организаций на УСН и ОСН, иностранных представительств. Минск, Неманская, 24.">
 <meta name="robots" content="noindex"><link rel="icon" href="img/logo-mark.svg">
-<link rel="preload" as="script" href="pocket.js?v=13" media="(max-width:940px)" fetchpriority="high">
+<link rel="preload" as="script" href="pocket.js?v=16" media="(max-width:940px)" fetchpriority="high">
 <link rel="preload" as="script" href="part0.js?v=13" media="(max-width:940px)" fetchpriority="high">
-<link rel="stylesheet" href="quiz.css?v=14"><link rel="stylesheet" href="green.css?v=15">
+<link rel="stylesheet" href="quiz.css?v=14"><link rel="stylesheet" href="green.css?v=16">
 </head><body>
 <header><a class="brand" href="#start"><img src="img/logo-mark.svg" alt="">Сонель</a>
 <nav><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#trust">Вопросы</a><a href="#team">О компании</a><a href="#office">Контакты</a></nav>
@@ -46,15 +46,18 @@
 <details><summary>Что влияет на стоимость обслуживания?</summary><p>Важны объём документов и платежей, налоговый режим, число сотрудников и задачи, которые вы нам передаёте. Например, для расчёта только кадрового учёта уточним, сколько человек в штате и как часто вы нанимаете сотрудников.</p></details>
 <details><summary>Кто возместит штраф за ошибку в отчёте?</summary><p>Если штраф или пеню начислили из-за нашей ошибки, возместим их по условиям договора. Профессиональная ответственность «Сонель» застрахована в Белгосстрахе.</p></details>
 </div></section>
-<section id="team"><img class="team" loading="lazy" decoding="async" src="img/team.webp" alt="Коллектив «Сонель» в минском офисе" width="1440" height="1109">
-<div class="copy"><h2>Команда «Сонель»</h2>
-<p>Хотите передать нам учёт или обсудить отчётность? Позвоните напрямую руководителю или главному бухгалтеру.</p>
+<section id="team">
+<div class="copy"><h2>С кем обсудить<br>ваш вопрос?</h2>
 <div class="direct">
-<div><h3>Кноте Олег Александрович</h3><p>Учредитель и руководитель</p><a href="tel:+375291402025">+375 29 140-20-25</a></div>
-<div><h3>Кноте Алла Викторовна</h3><p>Учредитель и главный бухгалтер</p><a href="tel:+375445444714">+375 44 544-47-14</a></div>
+<div><small>Обсудить сотрудничество</small><h3>Олег Александрович Кноте</h3><p>Учредитель и руководитель</p><a href="tel:+375291402025">+375 29 140-20-25 <span aria-hidden="true">↗</span></a></div>
+<div><small>Задать вопрос по учёту</small><h3>Алла Викторовна Кноте</h3><p>Учредитель и главный бухгалтер</p><a href="tel:+375445444714">+375 44 544-47-14 <span aria-hidden="true">↗</span></a></div>
 </div>
-<details class="record"><summary>Реквизиты ООО «Сонель»</summary><dl><div><dt>УНП</dt><dd id="unp">191448957</dd></div><div><dt>Регистрация</dt><dd>14 мая 2011 г.</dd></div><div><dt>Статус</dt><dd>Действующий</dd></div></dl>
-<div class="registry-actions"><button type="button" id="copy-unp" aria-live="polite">Скопировать УНП</button></div></details><a class="hello" href="https://t.me/+375291402025">Написать в Telegram ↗</a></div></section>
+<div class="team-links"><button type="button" aria-haspopup="dialog" id="show-record">Реквизиты ООО «Сонель»</button><a class="hello" href="https://t.me/+375291402025">Написать в Telegram ↗</a></div></div>
+<div class="team-photo"><img class="team" loading="lazy" decoding="async" src="img/team.webp" alt="Коллектив «Сонель» в минском офисе" width="1440" height="1109">
+</div>
+</section>
+<dialog class="record" aria-labelledby="record-title"><form method="dialog"><h3 id="record-title">Реквизиты ООО «Сонель»</h3><button aria-label="Закрыть">×</button></form><dl><div><dt>УНП</dt><dd id="unp">191448957</dd></div><div><dt>Регистрация</dt><dd>14 мая 2011 г.</dd></div><div><dt>Статус</dt><dd>Действующий</dd></div></dl>
+<div class="registry-actions"><button type="button" id="copy-unp" aria-live="polite">Скопировать УНП</button></div></dialog>
 <section id="office"><div class="copy">
 <h2>Обсудим <br>ваш учёт?</h2>
 <a class="phone" href="tel:+375291402025">+375 29 140-20-25</a>
@@ -70,7 +73,7 @@
 const head=document.querySelector('header'),burger=document.querySelector('#burger');
 head.onclick=e=>{const show=e.target===burger&&!head.classList.contains('open');head.classList.toggle('open',show);burger.setAttribute('aria-expanded',show);burger.textContent=show?'×':'☰'};
 // Use the same layout for every answer so flex centring never shifts the heading.
-for(const section of document.querySelectorAll('#services,#trust,#team')){
+for(const section of document.querySelectorAll('#services,#trust')){
  const copy=section.querySelector('.copy'),items=[...copy.querySelectorAll('details')];
  for(const item of items){
   const panel=document.createElement('div');panel.className='answer';
@@ -143,6 +146,9 @@ rates.forEach((button,i)=>button.onclick=()=>{
 });
 </script>
 <script>
+const recordDialog=document.querySelector('dialog.record');
+document.getElementById('show-record').onclick=()=>recordDialog.showModal();
+recordDialog.onclick=e=>{if(e.target===recordDialog){const r=recordDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)recordDialog.close()}};
 const copyUnp=document.getElementById('copy-unp');
 let restoreLabel;
 copyUnp.onclick=async()=>{
@@ -164,7 +170,7 @@ const years=year-2011-Number(today<new Date(year,4,14));
 const last=years%10,plural=years%100>=11&&years%100<=14?0:last===1?1:last>=2&&last<=4?2:0;
 window.sonelYears=[32+Math.floor(years/10),42+last,52+plural];
 const bundle=document.createElement('script');
-bundle.src=smallScreen.matches?'pocket.js?v=13':'motion.js?v=12';
+bundle.src=smallScreen.matches?'pocket.js?v=16':'motion.js?v=16';
 bundle.onerror=()=>document.body.classList.remove('motion');
 document.body.classList.add('motion');document.head.append(bundle);
 smallScreen.addEventListener('change',()=>{if(!document.querySelector('.qz.open'))location.reload()});

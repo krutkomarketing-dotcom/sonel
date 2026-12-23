@@ -245,3 +245,39 @@ details[open] summary::after{background-size:100% 2px,2px 0}
  .motion #team h2{font-size:clamp(29px,7.8vw,46px)}
 }
 @media(min-width:941px) and (max-width:1200px){#price .rates button:last-child{font-size:12px}}
+
+/* Team and direct contacts */
+body #team,body.motion #team,body:not(.motion) #team{isolation:isolate;display:grid;grid-template-columns:46% 54%;align-items:stretch;gap:0;min-height:0;padding:0;background:#073e32;color:white;z-index:4;scroll-margin-top:76px}
+.motion #team::before,#team .mobile-model{display:none}
+#team .copy{align-self:center;width:100%;max-width:none;margin:0;padding:clamp(36px,4.25vw,84px)}
+#team h2{font-size:clamp(40px,4.6vw,72px);line-height:1.04;margin:0 0 2.3vw;letter-spacing:-.052em}
+#team .team-photo{position:relative;overflow:hidden}
+#team .team-photo .team{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:74% 65%;border-radius:0;margin:0}
+#team .direct>div{border-top:1px solid #ffffff48;padding:clamp(17px,1.85vw,34px) 0}
+#team .direct small{display:block;font-size:clamp(14px,1.22vw,20px);font-weight:650;margin-bottom:12px;color:#c2f7a1}
+#team .direct h3{font-size:clamp(19px,2vw,32px);letter-spacing:-.034em}
+#team .direct p{color:#e5f2e9;margin:6px 0 12px;font-size:clamp(15px,1.25vw,20px)}
+#team .direct a{font-size:clamp(19px,1.8vw,29px);color:white;letter-spacing:-.02em;text-decoration:none}
+#team .direct span,#team .direct a:hover{color:#c2f7a1}
+.team-links{display:flex;flex-wrap:wrap;gap:8px 20px;border-top:1px solid #ffffff48;padding-top:15px}
+#team .team-links>*{font-size:clamp(13px,1.1vw,17px);color:#e5f2e9;font-weight:550;line-height:1.5;margin:0;padding:6px 0;text-decoration:underline;text-underline-offset:4px}
+dialog.record{background:#f5f7ef;color:#073e32;border:0;border-radius:20px;padding:24px;width:min(92vw,470px);margin:auto}
+dialog.record::backdrop{background:#00221acc}
+dialog.record form{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px}
+dialog.record form button{font-size:26px;min-width:40px;height:40px}
+html:has(dialog.record[open]){overflow:hidden}
+@media(max-width:1100px) and (min-width:941px){#team .copy{padding:30px}#team .team-photo .team{object-position:71% center}.team-links{column-gap:12px}}
+@media(max-width:940px){
+ body #team,body.motion #team,body:not(.motion) #team{grid-template-columns:100%;scroll-margin-top:63px}
+ #team .team-photo{grid-row:1;aspect-ratio:1.5}
+ #team .team-photo .team{object-position:50% 95%}
+ #team .copy{padding:28px 6% 32px;max-width:680px;margin:auto}
+ .motion #team h2,#team h2{font-size:clamp(34px,8.7vw,48px);margin-bottom:22px}
+ #team .direct>div{padding:22px 0}
+ #team .direct small{margin-bottom:8px;font-size:15px}
+ #team .direct h3{font-size:clamp(18px,5vw,24px)}
+ #team .direct a{font-size:21px}
+ #team .team-links>*{font-size:14px}
+}
+@media(min-width:941px){body.motion #team,body:not(.motion) #team{min-height:calc(100svh - 76px);align-content:center;grid-template-rows:auto;scroll-margin-top:76px}#team .team-photo{min-height:clamp(47vw,100svh - 76px,53vw)}}
+
