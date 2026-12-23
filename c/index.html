@@ -4,7 +4,7 @@
 <title>Сонель — бухгалтерия для ООО и ИП в Минске</title>
 <meta name="description" content="Бухгалтерский и кадровый учёт с 2011 года. Пакеты для ИП, организаций на УСН и ОСН, иностранных представительств. Минск, Неманская, 24.">
 <meta name="robots" content="noindex"><link rel="icon" href="img/logo-mark.svg">
-<link rel="preload" as="script" href="pocket.js?v=18" media="(max-width:940px)" fetchpriority="high">
+<link rel="preload" as="script" href="pocket.js?v=19" media="(max-width:940px)" fetchpriority="high">
 <link rel="preload" as="script" href="part0.js?v=13" media="(max-width:940px)" fetchpriority="high">
 <link rel="stylesheet" href="quiz.css?v=14"><link rel="stylesheet" href="green.css?v=18">
 </head><body>
@@ -31,10 +31,10 @@
 <section id="price"><div class="copy">
 <h2>Цены на услуги</h2>
 <div class="rates" role="group" aria-label="Варианты обслуживания">
-<button data-price="240" aria-pressed="true">УСН <b>от 240 BYN</b></button>
-<button data-price="300" aria-pressed="false">ОСН <b>от 300 BYN</b></button>
-<button data-price="150" aria-pressed="false">ИП <b>от 150 BYN</b></button>
-<button data-price="450" aria-pressed="false">Представительства <b>от 450 USD</b></button>
+<button data-price="240" data-coins="2" aria-pressed="true">УСН <b>от 240 BYN</b></button>
+<button data-price="300" data-coins="1" aria-pressed="false">ОСН <b>от 300 BYN</b></button>
+<button data-price="150" data-coins="3" aria-pressed="false">ИП <b>от 150 BYN</b></button>
+<button data-price="450" data-coins="0" aria-pressed="false">Представительства <b>от 450 USD</b></button>
 </div>
 <div id="plan" aria-live="polite"></div>
 <button class="request" data-quiz>Запросить расчёт <span>↗</span></button></div></section>
@@ -47,7 +47,8 @@
 <details><summary>Кто возместит штраф за ошибку в отчёте?</summary><p>Если штраф или пеню начислили из-за нашей ошибки, возместим их по условиям договора. Профессиональная ответственность «Сонель» застрахована в Белгосстрахе.</p></details>
 </div></section>
 <section id="team">
-<div class="copy"><h2>С кем обсудить<br>ваш вопрос?</h2>
+<div class="copy"><h2>Команда «Сонель»</h2>
+<p>Связаться с руководителями можно напрямую.</p>
 <div class="direct">
 <div><small>Обсудить сотрудничество</small><h3>Олег Александрович Кноте</h3><p>Учредитель и руководитель</p><a href="tel:+375291402025">+375 29 140-20-25 <span aria-hidden="true">↗</span></a></div>
 <div><small>Задать вопрос по учёту</small><h3>Алла Викторовна Кноте</h3><p>Учредитель и главный бухгалтер</p><a href="tel:+375445444714">+375 44 544-47-14 <span aria-hidden="true">↗</span></a></div>
@@ -174,7 +175,7 @@ const years=year-2011-Number(today<new Date(year,4,14));
 const last=years%10,plural=years%100>=11&&years%100<=14?0:last===1?1:last>=2&&last<=4?2:0;
 window.sonelYears=[32+Math.floor(years/10),42+last,52+plural];
 const bundle=document.createElement('script');
-bundle.src=smallScreen.matches?'pocket.js?v=18':'motion.js?v=18';
+bundle.src=smallScreen.matches?'pocket.js?v=19':'motion.js?v=19';
 bundle.onerror=()=>document.body.classList.remove('motion');
 document.body.classList.add('motion');document.head.append(bundle);
 smallScreen.addEventListener('change',()=>{if(!document.querySelector('.qz.open'))location.reload()});
