@@ -279,5 +279,17 @@ html:has(dialog.record[open]){overflow:hidden}
  #team .direct a{font-size:21px}
  #team .team-links>*{font-size:14px}
 }
-@media(min-width:941px){body.motion #team,body:not(.motion) #team{min-height:calc(100svh - 76px);align-content:center;grid-template-rows:auto;scroll-margin-top:76px}#team .team-photo{min-height:clamp(47vw,100svh - 76px,53vw)}}
+@media(min-width:941px){body.motion #team,body:not(.motion) #team{min-height:calc(100svh - 76px);align-content:center;grid-template-rows:auto;scroll-margin-top:76px}}
 
+
+/* Keep the full width of the original group photo inside the section. */
+#team .team-photo{
+ align-self:center;width:auto;aspect-ratio:1.38;margin:36px 4.25vw 36px 0;
+ border:clamp(5px,.52vw,10px) solid #e7eee1;border-radius:clamp(18px,2vw,34px);
+ box-shadow:0 12px 36px #002b2140;background:#e7eee1
+}
+#team .team-photo .team{object-position:center 94%;border-radius:0}
+@media(max-width:940px){
+ #team .team-photo{margin:36px auto 0;width:min(88%,600px);aspect-ratio:1.39;border-radius:20px}
+ .motion main{overflow-x:clip}
+}
