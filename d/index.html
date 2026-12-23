@@ -140,20 +140,32 @@ footer{background:#112e46;color:white;padding:55px 0 24px}footer h2{margin-botto
 @media(max-width:930px){.people{grid-template-columns:100%;gap:32px}.people figure{aspect-ratio:1.44;border-width:4px;border-radius:18px}.direct{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}}
 @media(max-width:700px){.direct{display:block}.people h2{margin-bottom:18px;font-size:clamp(28px,8.5vw,36px)}.team-links{font-size:14px}.people figure{grid-row:2}.direct h3{font-size:21px}}
 
-#office{padding:0 0 24px}
-.closing{background:#edf6f5;color:var(--text);padding:clamp(48px,5vw,82px) 0}
-.closing .wrap{display:grid;grid-template-columns:59% 35%;gap:6%;align-items:center}
-.closing h2{max-width:16em;margin-bottom:20px;text-wrap:balance}
-.closing p{font-size:clamp(17px,1.3vw,20px);max-width:34em;line-height:1.55;text-wrap:pretty}
-.closing .actions{margin-top:30px}
-.closing .actions a{display:inline-flex;align-items:center;gap:8px;border:0;color:var(--ink);font-weight:800;font-size:17px}
-.closing a:hover{color:#00483d;text-decoration:underline;text-underline-offset:4px}
-.office-info{border-left:1px solid #b9d1cf;padding-left:clamp(34px,4.2vw,72px);line-height:1.7}
-.office-info h3{margin:0 0 10px}.office-info a{display:block;width:fit-content;color:var(--ink);font-weight:700}
-.office-info address{font-style:normal;margin-bottom:16px}
-#office .legal{margin-top:0;border:none}
-@media(max-width:930px){.closing .wrap{grid-template-columns:1fr;gap:30px}.office-info{padding:26px 0 0;border-left:0;border-top:1px solid #b9d1cf}.closing .actions{flex-wrap:wrap}.closing .btn{width:auto}.closing .actions a{min-height:44px}}
-@media(max-width:540px){.closing .actions{flex-direction:column;align-items:stretch;gap:10px}.closing .actions a{justify-content:center}.closing .btn{font-size:16px}.closing h2{font-size:clamp(27px,7.6vw,34px)}}
+
+#office{padding:0;text-align:center}
+.closing{position:relative;overflow:hidden;background:linear-gradient(115deg,#e1f3ee,#f4fbfa 51%,#e0f3f0);color:var(--text);padding:clamp(48px,6vw,92px) 0}
+.closing:before,.closing:after{content:'';position:absolute;width:52%;height:230%;border-radius:50%;background:repeating-radial-gradient(ellipse closest-side,transparent 0 12px,#00856824 12.5px 13px,transparent 13.5px 17px);pointer-events:none}
+.closing:before{right:77%;top:-85%;transform:rotate(32deg)}
+.closing:after{left:77%;bottom:-85%;transform:rotate(32deg)}
+.closing .wrap{position:relative;z-index:1}
+.closing h2{font-size:clamp(31px,3.55vw,54px);text-wrap:balance;margin:0 auto 20px}
+.closing p{font-size:clamp(17px,1.35vw,20px);max-width:34em;margin:auto;text-wrap:balance}
+.closing .actions{justify-content:center;gap:30px;margin:32px auto 0;flex-wrap:wrap}
+.closing .actions a{display:inline-flex;align-items:center;gap:9px;color:var(--ink);font-weight:800;font-size:18px;border:0;min-height:44px}
+.closing .btn{width:auto;padding:17px 26px;font-size:16px}
+.closing .actions a:hover,.info a:hover{color:#00483d;text-decoration:underline;text-underline-offset:4px}
+.info{background:white;color:var(--text)}
+.info .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding-block:38px;max-width:1080px}
+.info .wrap>div+div{border-left:1px solid var(--line)}
+.info svg{color:var(--ink);display:block;margin:0 auto 12px}
+.info h3{margin:0 0 7px;font-size:19px}
+.info address,.info p,.info a{font-style:normal;display:block;font-size:16px;line-height:1.55;color:var(--text2)}
+.info a{color:var(--ink);font-weight:650;width:fit-content;margin:auto}
+#office .legal{margin:0;border:none;padding:23px 0;align-items:center;flex-direction:row;gap:16px;justify-content:space-between}
+#services h2,#price h2{text-align:center}
+@media(min-width:600px){#services .grid{text-align:center}#services article{display:block}#services article p{max-width:35ch;margin:auto}}
+@media(max-width:930px){.pair h2,.people h2,.people h2+p{text-align:center}.team-links{justify-content:center}.direct{text-align:center}.pair h2{margin-bottom:8px}.closing:before{right:88%}.closing:after{left:88%}.info .wrap{width:96%;padding-block:32px}.info address,.info p,.info a{font-size:14px}.info h3{font-size:17px}#office .legal{font-size:12px;width:94%}}
+@media(min-width:600px) and (max-width:740px){#services .grid,.direct{display:grid;grid-template-columns:repeat(2,1fr)}.direct h3{font-size:19px}.direct a{font-size:19px}.hero .split{text-align:center}.hero p{margin-inline:auto}.hero .btn{width:auto;margin:auto}}
+@media(max-width:599px){.closing h2{font-size:clamp(26px,7.8vw,35px)}.closing p{font-size:16px;text-wrap:pretty}.closing .actions{flex-direction:column;gap:10px;margin-top:24px}.closing:before,.closing:after{opacity:.45}.closing:before{top:-163%}.closing:after{bottom:-163%}.info .wrap{grid-template-columns:1fr 1fr;row-gap:25px}.info .wrap>div:last-child{border:0;grid-column:1/-1;border-top:1px solid var(--line);margin:0 5%;padding-top:22px}.info h3{font-size:16px}.info svg{margin-bottom:8px}.info a{font-size:16px;line-height:1.8}#office .legal{display:grid;grid-template-columns:1fr auto;text-align:left;width:90%;gap:8px}#office .legal a:last-child{grid-column:2;grid-row:1/3}#office .legal a:nth-child(2){grid-column:1}#office .legal span{grid-row:1}.info address,.info p{font-size:13px}}
 </style>
 </head><body id="home"><header><div class="wrap head"><a class="brand" href="#home"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><path d="M34 9a17 17 0 1 0 0 24" fill="none" stroke="#009783" stroke-width="7"/><circle cx="21" cy="21" r="6" fill="#204676"/></svg>Сонель</a><nav id="nav"><a href="#services">Услуги</a><a href="#price">Цены</a><a href="#faq">Вопросы</a><a href="#about">О компании</a><a href="#office">Контакты</a></nav>
 <a class="phone" href="tel:+375291402025"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a16 16 0 0 0 7 7l2-3 5 2v4q0 2-3 1A20 20 0 0 1 3 6q0-3 1-3"/></svg>+375 29 140-20-25</a><button class="outline" data-quiz>Консультация</button><button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button></div></header>
@@ -196,7 +208,7 @@ copy.onclick=async()=>{try{await navigator.clipboard.writeText('191448957');copy
 <footer id="office"><div class="closing"><div class="wrap"><div><h2>Сколько будет стоить ваш&nbsp;учёт?</h2>
 <p>Позвоните нам или ответьте на несколько вопросов о бизнесе. Мы рассчитаем стоимость, объясним, какие услуги войдут в цену, и подскажем, с чего начать.</p>
 <div class="actions"><button data-quiz class="btn">Запросить расчёт <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><a aria-label="Позвонить в Сонель по номеру +375 29 140-20-25" href="tel:+375291402025"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a16 16 0 0 0 7 7l2-3 5 2v4q0 2-3 1A20 20 0 0 1 3 6q0-3 1-3"/></svg>+375 29 140-20-25</a></div></div>
-<div class="office-info"><h3>Офис в Минске</h3><address>ул. Неманская, 24, офис 20, 3 этаж<br>Пн–пт, 9:00–18:00</address><a href="tel:+375173603653">+375 17 360-36-53</a><a href="mailto:sonel.buh@gmail.com">sonel.buh@gmail.com</a></div>
+</div></div><div class="info"><div class="wrap"><div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg><h3>Офис в Минске</h3><address>ул. Неманская, 24<br>3 этаж, офис 20</address></div><div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg><h3>Время работы</h3><p>Понедельник – пятница<br>с 9:00 до 18:00</p></div><div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2M3 7l9 6 9-6"/></svg><h3>Контакты</h3><a href="tel:+375173603653">+375 17 360-36-53</a><a href="mailto:sonel.buh@gmail.com">sonel.buh@gmail.com</a></div>
 </div></div><div class="wrap"><div class="legal"><span>ООО «Сонель» · УНП 191448957</span><a href="../c/politika.html">Обработка персональных данных</a><a href="#home">Наверх ↑</a></div></div></footer>
 <script>
 const menuButton=document.querySelector('#menu');
